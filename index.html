@@ -1203,6 +1203,16 @@
     if (v) { form.querySelector('input[name=Portal][value=' + v + ']').checked = true; setPortal(v); updatePrice(); document.getElementById('start').scrollIntoView(); }
   }
   window.addEventListener('hashchange', fromHash);
+  // The hero buttons must work on every tap, even when the address already ends in #builder or #homeowner
+  // (a repeat tap does not fire hashchange, so the button looked dead after going back up the page).
+  document.querySelectorAll('a[href="#builder"], a[href="#homeowner"]').forEach(function (a) {
+    a.addEventListener('click', function (ev) {
+      ev.preventDefault();
+      var h = a.getAttribute('href');
+      try { history.replaceState(null, '', h); } catch (e) {}
+      fromHash();
+    });
+  });
   setPortal('Builder'); fromHash();
   form.addEventListener('submit', function (ev) {
     var missing = [];
