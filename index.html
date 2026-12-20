@@ -403,6 +403,7 @@
   footer { background:var(--deep); color:#9fb3c6; padding:28px 0 36px; font-size:14px; }
   footer .wrap { display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap; }
   footer a { color:#fff; }
+footer .disclaimer { flex-basis:100%; font-size:13px; line-height:1.55; color:#c9d6e2; border-top:1px solid rgba(255,255,255,.15); padding-top:14px; margin-top:6px; }
 
   @media (max-width:860px) {
     .hero .wrap { grid-template-columns:1fr; padding-top:44px; gap:32px; }
@@ -648,6 +649,7 @@
 <div class="formhead">
 <h2>Start your job</h2>
 <p>Your answers go straight onto your drawings, so check names, addresses and dimensions. Questions marked <span class="req">*</span> are required. Leave anything you don't know blank, and we'll follow up instead of guessing.</p>
+<p class="hint"><b>Please note:</b> BL Plans drawings are permit drawings, not engineered or sealed drawings. If your project needs an engineer, you'll hire one, and the engineer may redesign any part of it. <a href="#disclaimer">Read the full disclaimer</a>.</p>
 </div>
 <div class="fgrid">
 <nav class="toc" aria-label="Form sections">
@@ -1068,6 +1070,7 @@
     <li>Dimensions taken from photos, sketches or scans are approximate. The builder will verify all dimensions, elevations and existing conditions in the field before ordering materials or starting work, and will report any discrepancy to BL Plans in writing before proceeding.</li>
     <li>The builder will review the drawings before submitting them for permit and before building. The builder is responsible for construction means and methods, job-site safety, and compliance with all codes, ordinances, manufacturer instructions and permit conditions. Building department approval does not change this.</li>
     <li>The drawings are permit drawings. They are not licensed architectural or engineering drawings, and they are not prepared, sealed or reviewed by a licensed architect or professional engineer. BL Plans does not provide engineering. Engineered products such as trusses and LVL, PSL or I-joist members are designed by their manufacturer. Where engineering is required, the builder will obtain it from a Michigan-licensed engineer.</li>
+    <li>Any framing elevation, wall package, header or beam size, bracing layout or calculation BL Plans provides is for information and coordination only. It is not engineered, sealed or certified, and it may not be accepted or sealed by an engineer as drawn. The builder is responsible for having a licensed engineer design and seal any structural item the building department or the code requires.</li>
     <li>BL Plans does not visit the site or observe construction unless agreed in writing. Changes to the drawings by others, or construction that departs from them, are the responsibility of the party who makes them.</li>
     <li>To the fullest extent permitted by law, BL Plans' total liability for any claim relating to the drawings is limited to the fee paid for them.</li>
     <li>The drawings are for this job only and remain the property of BL Plans. They may not be reused or shared without written permission.</li>
@@ -1082,6 +1085,7 @@
     <li>Dimensions taken from photos, sketches or scans are approximate. The owner, or the owner's builder, will verify all dimensions, elevations and existing conditions in the field before ordering materials or starting work, and will report any discrepancy to BL Plans in writing before proceeding.</li>
     <li>The owner will review the drawings before submitting them for permit and before building. The owner and the owner's builder are responsible for construction means and methods, job-site safety, and compliance with all codes, ordinances, manufacturer instructions and permit conditions. Building department approval does not change this.</li>
     <li>The drawings are permit drawings. They are not licensed architectural or engineering drawings, and they are not prepared, sealed or reviewed by a licensed architect or professional engineer. BL Plans does not provide engineering. Engineered products such as trusses and LVL, PSL or I-joist members are designed by their manufacturer. Where engineering is required, the owner will obtain it from a Michigan-licensed engineer.</li>
+    <li>Any framing elevation, wall package, header or beam size, bracing layout or calculation BL Plans provides is for information and coordination only. It is not engineered, sealed or certified, and it may not be accepted or sealed by an engineer as drawn. The owner is responsible for having a licensed engineer design and seal any structural item the building department or the code requires.</li>
     <li>BL Plans does not visit the site or observe construction unless agreed in writing. Changes to the drawings by others, or construction that departs from them, are the responsibility of the party who makes them.</li>
     <li>To the fullest extent permitted by law, BL Plans' total liability for any claim relating to the drawings is limited to the fee paid for them.</li>
     <li>The drawings are for this job only and remain the property of BL Plans. They may not be reused or shared without written permission.</li>
@@ -1115,6 +1119,7 @@
   <div class="wrap">
     <h2>Common questions</h2>
     <div class="faqlist">
+      <details><summary>Are your drawings engineered or stamped?</summary><p>No. BL Plans prepares permit drawings and is not a licensed architect or engineer. Nothing we provide, including framing details, tall wall packages or calculations, is engineered, sealed or certified. If your township or your project needs an engineer's seal, you'll hire a Michigan-licensed engineer, who may redesign any part of it. See the full disclaimer at the bottom of this page.</p></details>
       <details><summary>How long does a set take?</summary><p>Average turnaround is 3 to 5 business days for decks, porches, remodels, basement finishes, garages and pole barns, 5 to 7 for additions and 7 to 10 for new homes. The clock starts once your payment has been received and accepted and we have every answer and document we asked for. It does not start when you place the order or when the invoice is sent, and a bank transfer can take a few business days to clear. Changes after delivery take 1 to 2 business days.</p></details>
       <details><summary>What do I get?</summary><p>A PDF set on 24 x 36 sheets with every sheet your permit needs, a title block on each sheet, and a cover listing anything still to verify in red. Print it or upload it to your township.</p></details>
       <details><summary>Are these engineered drawings?</summary><p>No. They're permit drawings, not licensed architectural or engineering drawings. Trusses, LVLs and other engineered products are designed by their supplier. If your township requires engineering, for example on a post-frame building or a retaining wall, you hire a Michigan-licensed engineer and we coordinate the drawings with their design.</p></details>
@@ -1131,6 +1136,7 @@
   <div class="wrap">
     <span>BL Plans, Spring Lake, Michigan</span>
     <button type="button" class="linkbtn" id="openPrices">Price list</button>
+    <div class="disclaimer" id="disclaimer"><b>Disclaimer.</b> BL Plans prepares permit drawings. BL Plans is not a licensed architect or professional engineer, and no drawing, detail, framing layout, wall package or calculation we provide is engineered, sealed or certified. Any structural sizes, framing or calculations shown are for information and coordination only, and must be designed, reviewed and sealed by a Michigan-licensed engineer wherever the building department or the code requires it. An engineer may change or replace any part of our drawings, and an engineer is not required to accept or seal them as drawn. The builder or owner is responsible for verifying all dimensions, site conditions, zoning, setbacks and code compliance, and for construction means, methods and safety. Building department approval does not make the drawings engineered. Every order is subject to the terms accepted when it is placed.</div>
   </div>
 </footer>
 
